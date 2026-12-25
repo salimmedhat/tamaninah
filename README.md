@@ -8,9 +8,11 @@
 
 [كل الإصدارات · All releases](https://github.com/salimmedhat/tamaninah/releases) · [الموقع · Website](https://salimmedhat.github.io/tamaninah/) · [البورتفوليو · Portfolio](https://salimmedhat.github.io/)
 
-| الإصدار · Version | الحجم · Size | أندرويد · Android | sha256 |
-| --- | --- | --- | --- |
-| 3.5 | 602 KB | 5.0+ | `893e88013f9e46d78708c1c714c974a00d3a06b65925a542f9fbdd91628f3100` |
+| Version | Size | Android |
+| --- | --- | --- |
+| 3.5 | 602 KB | 5.0+ |
+
+sha256 `893e88013f9e46d78708c1c714c974a00d3a06b65925a542f9fbdd91628f3100`
 
 <p>
   <img src="shots/home-streak.png" width="240" alt="الرئيسية مع عدّاد الاستمرار" />
