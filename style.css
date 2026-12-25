@@ -114,7 +114,9 @@ h2{font-size:24px;font-weight:500;letter-spacing:0;line-height:1.4}
   scrollbar-width:thin;scrollbar-color:var(--line2) transparent;
 }
 .shots::-webkit-scrollbar{height:8px}
+.shots::-webkit-scrollbar-track{background:transparent}
 .shots::-webkit-scrollbar-thumb{background:var(--line2);border-radius:8px}
+.shots::-webkit-scrollbar-button{display:none;width:0;height:0}
 .shot{flex:0 0 196px;scroll-snap-align:start}
 .shot img{
   width:100%;aspect-ratio:720/1600;object-fit:cover;object-position:top center;
